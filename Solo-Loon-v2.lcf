@@ -5,7 +5,7 @@
 # Domain supplements: yeahwu/Rules-For-Quantumult-X
 # Remote lists: blackmatrix7/ios_rule_script (archived 2026-11-28 per repository banner).
 # Not a complete or behavior-identical conversion. No MRS, JS, MITM or ad blocking.
-# Add subscription in Loon UI. Select proven node in AI-Fixed.
+# Add subscription in Loon UI. Select proven node in AI固定.
 # Regional groups are static and may be empty. Name matching does not verify geography.
 [General]
 ip-mode = v4-only
@@ -29,93 +29,93 @@ bypass-tun = 10.0.0.0/8,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.168.0.0/16
 loon = tailscale,allow-inbound=true
 
 [Remote Proxy]
-# Add your own subscription here through Loon UI; keep its URL private.
-# Example (replace with your own, never commit real tokens):
-# My-Sub = https://example.com/api/v1/client/subscribe?token=YOUR_TOKEN,udp=true,block-quic=true,fast-open=default,vmess-aead=default,skip-cert-verify=true,enabled=true,flexible-sni=false
+# 在此填入你的订阅地址（不要提交到公开仓库）：
+# 示例：My-Sub = https://example.com/api/v1/client/subscribe?token=YOUR_TOKEN,udp=true,block-quic=true,fast-open=default,vmess-aead=default,skip-cert-verify=true,enabled=true,flexible-sni=false
+# Import subscription here through Loon; keep its URL private.
 
 [Remote Filter]
-All-Filter = NameRegex, FilterKey = "^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明)).+$"
-SG-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(新加坡|狮城|Singapore|\bSG\b|🇸🇬)).+$"
-HK-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(香港|Hong.Kong|\bHK\b|🇭🇰)).+$"
-MO-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(澳门|澳門|Macau|Macao|\bMO\b|🇲🇴)).+$"
-JP-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(日本|东京|大阪|Japan|\bJP\b|🇯🇵)).+$"
-TW-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(台湾|臺灣|台北|Taiwan|\bTW\b|🇹🇼)).+$"
-US-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(美国|美國|USA|United.States|\bUS\b|🇺🇸)).+$"
-UK-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(英国|英國|伦敦|Britain|United.Kingdom|\bUK\b|🇬🇧)).+$"
-DE-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(德国|德國|法兰克福|Germany|\bDE\b|🇩🇪)).+$"
-FR-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(法国|法國|巴黎|France|\bFR\b|🇫🇷)).+$"
-RU-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(俄罗斯|俄羅斯|Russia|\bRU\b|🇷🇺)).+$"
-CA-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(加拿大|Canada|\bCA\b|🇨🇦)).+$"
-AU-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(澳大利亚|澳洲|Australia|\bAU\b|🇦🇺)).+$"
-KR-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(韩国|韓國|首尔|Korea|\bKR\b|🇰🇷)).+$"
-IT-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(意大利|義大利|Italy|\bIT\b|🇮🇹)).+$"
-ES-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(西班牙|Spain|\bES\b|🇪🇸)).+$"
-NL-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(荷兰|荷蘭|Netherlands|\bNL\b|🇳🇱)).+$"
-FI-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(芬兰|Finland|\bFI\b|🇫🇮)).+$"
-NO-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(挪威|Norway|\bNO\b|🇳🇴)).+$"
-SE-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(瑞典|Sweden|\bSE\b|🇸🇪)).+$"
-CH-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(瑞士|Switzerland|\bCH\b|🇨🇭)).+$"
-PL-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(波兰|Poland|\bPL\b|🇵🇱)).+$"
-IN-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(印度|India|\bIN\b|🇮🇳)).+$"
-PH-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(菲律宾|Philippines|\bPH\b|🇵🇭)).+$"
-VN-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(越南|Vietnam|\bVN\b|🇻🇳)).+$"
-MY-Filter = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(马来西亚|Malaysia|\bMY\b|🇲🇾)).+$"
+全部过滤 = NameRegex, FilterKey = "^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明)).+$"
+新加坡过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(新加坡|狮城|Singapore|\bSG\b|🇸🇬)).+$"
+中国香港过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(香港|Hong.Kong|\bHK\b|🇭🇰)).+$"
+中国澳门过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(澳门|澳門|Macau|Macao|\bMO\b|🇲🇴)).+$"
+日本过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(日本|东京|大阪|Japan|\bJP\b|🇯🇵)).+$"
+中国台湾过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(台湾|臺灣|台北|Taiwan|\bTW\b|🇹🇼)).+$"
+美国过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(美国|美國|USA|United.States|\bUS\b|🇺🇸)).+$"
+英国过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(英国|英國|伦敦|Britain|United.Kingdom|\bUK\b|🇬🇧)).+$"
+德国过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(德国|德國|法兰克福|Germany|\bDE\b|🇩🇪)).+$"
+法国过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(法国|法國|巴黎|France|\bFR\b|🇫🇷)).+$"
+俄罗斯过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(俄罗斯|俄羅斯|Russia|\bRU\b|🇷🇺)).+$"
+加拿大过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(加拿大|Canada|\bCA\b|🇨🇦)).+$"
+澳大利亚过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(澳大利亚|澳洲|Australia|\bAU\b|🇦🇺)).+$"
+韩国过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(韩国|韓國|首尔|Korea|\bKR\b|🇰🇷)).+$"
+意大利过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(意大利|義大利|Italy|\bIT\b|🇮🇹)).+$"
+西班牙过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(西班牙|Spain|\bES\b|🇪🇸)).+$"
+荷兰过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(荷兰|荷蘭|Netherlands|\bNL\b|🇳🇱)).+$"
+芬兰过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(芬兰|Finland|\bFI\b|🇫🇮)).+$"
+挪威过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(挪威|Norway|\bNO\b|🇳🇴)).+$"
+瑞典过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(瑞典|Sweden|\bSE\b|🇸🇪)).+$"
+瑞士过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(瑞士|Switzerland|\bCH\b|🇨🇭)).+$"
+波兰过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(波兰|Poland|\bPL\b|🇵🇱)).+$"
+印度过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(印度|India|\bIN\b|🇮🇳)).+$"
+菲律宾过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(菲律宾|Philippines|\bPH\b|🇵🇭)).+$"
+越南过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(越南|Vietnam|\bVN\b|🇻🇳)).+$"
+马来西亚过滤 = NameRegex, FilterKey = "(?i)^(?!.*(套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明))(?=.*(马来西亚|Malaysia|\bMY\b|🇲🇾)).+$"
 
 [Proxy Group]
-🖥️ All-Nodes = select,All-Filter,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Server.png
-AI-Fixed = select,All-Filter,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Server.png
-🌍 Global-Auto = url-test,All-Filter,interval = 600,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-🌍 Global-Fallback = fallback,All-Filter,interval = 600,max-timeout = 3000,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Available_1.png
-🔘 PROXY-Gate = select,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Proxy.png
-Apple Push = select,DIRECT,🔘 PROXY-Gate,img-url = https://raw.githubusercontent.com/kiki-rgb-00/kiki/refs/heads/main/Ti/applepush.png
-YouTube = select,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/YouTube.png
-Netflix = select,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Netflix.png
-Disney+ = select,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Disney+.png
-Emby = select,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Emby.png
-Spotify = select,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Spotify.png
-TikTok = select,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/TikTok.png
-Twitch = select,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Twitch.png
-ChatGPT = select,AI-Fixed,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://raw.githubusercontent.com/kiki-rgb-00/kiki/refs/heads/main/Ti/ChatGPT.png
-Gemini = select,AI-Fixed,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/google-gemini.png
-Claude = select,AI-Fixed,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/anthropic.png
-Grok = select,AI-Fixed,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Grok.png
-Meta = select,AI-Fixed,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://raw.githubusercontent.com/kiki-rgb-00/kiki/refs/heads/main/Ti/Meta.png
-Telegram = select,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Telegram.png
-LINE = select,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Line.png
-LinkedIn = select,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT
-Microsoft = select,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Microsoft.png
-Google = select,AI-Fixed,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://raw.githubusercontent.com/kiki-rgb-00/kiki/refs/heads/main/Ti/Google.PNG
-Apple = select,DIRECT,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple_2.png
-iCloud = select,DIRECT,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/iCloud.png
-Amazon = select,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Amazon.png
-X = select,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/X.png
-Github = select,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/GitHub.png
-Speedtest = select,🔘 PROXY-Gate,🖥️ All-Nodes,🌍 Global-Fallback,🌍 Global-Auto,SG-Auto,HK-Auto,MO-Auto,JP-Auto,TW-Auto,US-Auto,UK-Auto,DE-Auto,FR-Auto,RU-Auto,CA-Auto,AU-Auto,KR-Auto,IT-Auto,ES-Auto,NL-Auto,FI-Auto,NO-Auto,SE-Auto,CH-Auto,PL-Auto,IN-Auto,PH-Auto,VN-Auto,MY-Auto,DIRECT,img-url = https://cdn.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Speedtest.png
-SG-Auto = url-test,SG-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-HK-Auto = url-test,HK-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-MO-Auto = url-test,MO-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-JP-Auto = url-test,JP-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-TW-Auto = url-test,TW-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-US-Auto = url-test,US-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-UK-Auto = url-test,UK-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-DE-Auto = url-test,DE-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-FR-Auto = url-test,FR-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-RU-Auto = url-test,RU-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-CA-Auto = url-test,CA-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-AU-Auto = url-test,AU-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-KR-Auto = url-test,KR-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-IT-Auto = url-test,IT-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-ES-Auto = url-test,ES-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-NL-Auto = url-test,NL-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-FI-Auto = url-test,FI-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-NO-Auto = url-test,NO-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-SE-Auto = url-test,SE-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-CH-Auto = url-test,CH-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-PL-Auto = url-test,PL-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-IN-Auto = url-test,IN-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-PH-Auto = url-test,PH-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-VN-Auto = url-test,VN-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
-MY-Auto = url-test,MY-Filter,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+🖥️ 全部节点 = select,全部过滤,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Server.png
+AI固定 = select,全部过滤,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Server.png
+🌍 全球自动 = url-test,全部过滤,interval = 600,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+🌍 全球备用 = fallback,全部过滤,interval = 600,max-timeout = 3000,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Available_1.png
+🔘 代理总闸 = select,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Proxy.png
+苹果推送 = select,DIRECT,🔘 代理总闸,img-url = https://raw.githubusercontent.com/kiki-rgb-00/kiki/refs/heads/main/Ti/applepush.png
+YouTube = select,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/YouTube.png
+Netflix = select,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Netflix.png
+Disney+ = select,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Disney+.png
+Emby = select,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Emby.png
+Spotify = select,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Spotify.png
+TikTok = select,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/TikTok.png
+Twitch = select,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Twitch.png
+ChatGPT = select,AI固定,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://raw.githubusercontent.com/kiki-rgb-00/kiki/refs/heads/main/Ti/ChatGPT.png
+Gemini = select,AI固定,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/google-gemini.png
+Claude = select,AI固定,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/anthropic.png
+Grok = select,AI固定,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Grok.png
+Meta = select,AI固定,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://raw.githubusercontent.com/kiki-rgb-00/kiki/refs/heads/main/Ti/Meta.png
+Telegram = select,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Telegram.png
+LINE = select,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Line.png
+LinkedIn = select,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT
+微软 = select,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Microsoft.png
+谷歌 = select,AI固定,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://raw.githubusercontent.com/kiki-rgb-00/kiki/refs/heads/main/Ti/Google.PNG
+苹果 = select,DIRECT,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple_2.png
+iCloud = select,DIRECT,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/iCloud.png
+亚马逊 = select,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Amazon.png
+X = select,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/X.png
+Github = select,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/GitHub.png
+测速 = select,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 全球自动,新加坡自动,中国香港自动,中国澳门自动,日本自动,中国台湾自动,美国自动,英国自动,德国自动,法国自动,俄罗斯自动,加拿大自动,澳大利亚自动,韩国自动,意大利自动,西班牙自动,荷兰自动,芬兰自动,挪威自动,瑞典自动,瑞士自动,波兰自动,印度自动,菲律宾自动,越南自动,马来西亚自动,DIRECT,img-url = https://cdn.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Speedtest.png
+新加坡自动 = url-test,新加坡过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+中国香港自动 = url-test,中国香港过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+中国澳门自动 = url-test,中国澳门过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+日本自动 = url-test,日本过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+中国台湾自动 = url-test,中国台湾过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+美国自动 = url-test,美国过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+英国自动 = url-test,英国过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+德国自动 = url-test,德国过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+法国自动 = url-test,法国过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+俄罗斯自动 = url-test,俄罗斯过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+加拿大自动 = url-test,加拿大过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+澳大利亚自动 = url-test,澳大利亚过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+韩国自动 = url-test,韩国过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+意大利自动 = url-test,意大利过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+西班牙自动 = url-test,西班牙过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+荷兰自动 = url-test,荷兰过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+芬兰自动 = url-test,芬兰过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+挪威自动 = url-test,挪威过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+瑞典自动 = url-test,瑞典过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+瑞士自动 = url-test,瑞士过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+波兰自动 = url-test,波兰过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+印度自动 = url-test,印度过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+菲律宾自动 = url-test,菲律宾过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+越南自动 = url-test,越南过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+马来西亚自动 = url-test,马来西亚过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
 
 [Rule]
 IP-CIDR,100.64.0.0/10,loon,no-resolve
@@ -123,14 +123,14 @@ IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
 IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
 IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
 IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
-DOMAIN-SUFFIX,push.apple.com,Apple Push
-DOMAIN-SUFFIX,push-apple.com.akadns.net,Apple Push
-DOMAIN-KEYWORD,apple.com.edgekey.net,Apple Push
-IP-CIDR,17.249.0.0/16,Apple Push,no-resolve
-IP-CIDR,17.252.0.0/16,Apple Push,no-resolve
-IP-CIDR,17.57.144.0/22,Apple Push,no-resolve
-IP-CIDR,17.188.128.0/18,Apple Push,no-resolve
-IP-CIDR,17.188.20.0/23,Apple Push,no-resolve
+DOMAIN-SUFFIX,push.apple.com,苹果推送
+DOMAIN-SUFFIX,push-apple.com.akadns.net,苹果推送
+DOMAIN-KEYWORD,apple.com.edgekey.net,苹果推送
+IP-CIDR,17.249.0.0/16,苹果推送,no-resolve
+IP-CIDR,17.252.0.0/16,苹果推送,no-resolve
+IP-CIDR,17.57.144.0/22,苹果推送,no-resolve
+IP-CIDR,17.188.128.0/18,苹果推送,no-resolve
+IP-CIDR,17.188.20.0/23,苹果推送,no-resolve
 DOMAIN,hatch.metaaivm.com,Meta
 DOMAIN-SUFFIX,ilce.alicdn.com,DIRECT
 DOMAIN-SUFFIX,biji.com,DIRECT
@@ -138,18 +138,18 @@ DOMAIN-SUFFIX,umiwi.com,DIRECT
 DOMAIN-SUFFIX,igetget.com,DIRECT
 DOMAIN-SUFFIX,luojilab.com,DIRECT
 DOMAIN-SUFFIX,muse.ai,Meta
-DOMAIN-SUFFIX,aicoin.com,🔘 PROXY-Gate
-DOMAIN-SUFFIX,coinbase.com,🔘 PROXY-Gate
-DOMAIN-SUFFIX,binance.com,🔘 PROXY-Gate
-DOMAIN-SUFFIX,kraken.com,🔘 PROXY-Gate
-DOMAIN-SUFFIX,crypto.com,🔘 PROXY-Gate
-DOMAIN-SUFFIX,okx.com,🔘 PROXY-Gate
-DOMAIN-SUFFIX,bybit.com,🔘 PROXY-Gate
-DOMAIN-SUFFIX,bitget.com,🔘 PROXY-Gate
-DOMAIN-SUFFIX,metamask.io,🔘 PROXY-Gate
-DOMAIN-SUFFIX,phantom.com,🔘 PROXY-Gate
-DOMAIN-SUFFIX,trustwallet.com,🔘 PROXY-Gate
-DOMAIN-SUFFIX,ledger.com,🔘 PROXY-Gate
+DOMAIN-SUFFIX,aicoin.com,🔘 代理总闸
+DOMAIN-SUFFIX,coinbase.com,🔘 代理总闸
+DOMAIN-SUFFIX,binance.com,🔘 代理总闸
+DOMAIN-SUFFIX,kraken.com,🔘 代理总闸
+DOMAIN-SUFFIX,crypto.com,🔘 代理总闸
+DOMAIN-SUFFIX,okx.com,🔘 代理总闸
+DOMAIN-SUFFIX,bybit.com,🔘 代理总闸
+DOMAIN-SUFFIX,bitget.com,🔘 代理总闸
+DOMAIN-SUFFIX,metamask.io,🔘 代理总闸
+DOMAIN-SUFFIX,phantom.com,🔘 代理总闸
+DOMAIN-SUFFIX,trustwallet.com,🔘 代理总闸
+DOMAIN-SUFFIX,ledger.com,🔘 代理总闸
 DOMAIN-SUFFIX,youtube.com,YouTube
 DOMAIN-SUFFIX,youtu.be,YouTube
 DOMAIN-SUFFIX,youtube-nocookie.com,YouTube
@@ -300,10 +300,10 @@ DOMAIN,pong.icloud.com,iCloud
 DOMAIN,metrics.icloud.com,iCloud
 DOMAIN-SUFFIX,apple-dns.net,iCloud
 DOMAIN-KEYWORD,icloud.com.akadns.net,iCloud
-DOMAIN-SUFFIX,gmail.com,Google
-DOMAIN-SUFFIX,googleusercontent.com,Google
-DOMAIN-SUFFIX,gstatic.com,Google
-DOMAIN-SUFFIX,googleapis.com,Google
+DOMAIN-SUFFIX,gmail.com,谷歌
+DOMAIN-SUFFIX,googleusercontent.com,谷歌
+DOMAIN-SUFFIX,gstatic.com,谷歌
+DOMAIN-SUFFIX,googleapis.com,谷歌
 DOMAIN-SUFFIX,x.com,X
 DOMAIN-SUFFIX,twitter.com,X
 DOMAIN-SUFFIX,t.co,X
@@ -332,27 +332,27 @@ DOMAIN-SUFFIX,raw.githubusercontent.com,Github
 DOMAIN-SUFFIX,github.io,Github
 DOMAIN-SUFFIX,github.dev,Github
 DOMAIN-SUFFIX,githubstatus.com,Github
-DOMAIN-SUFFIX,speedtest.net,Speedtest
-DOMAIN-SUFFIX,speedtest.com,Speedtest
-DOMAIN-SUFFIX,ookla.com,Speedtest
-DOMAIN-SUFFIX,ooklaserver.net,Speedtest
-DOMAIN-SUFFIX,ookla.net,Speedtest
-DOMAIN-SUFFIX,speedtestcustom.com,Speedtest
+DOMAIN-SUFFIX,speedtest.net,测速
+DOMAIN-SUFFIX,speedtest.com,测速
+DOMAIN-SUFFIX,ookla.com,测速
+DOMAIN-SUFFIX,ooklaserver.net,测速
+DOMAIN-SUFFIX,ookla.net,测速
+DOMAIN-SUFFIX,speedtestcustom.com,测速
 DOMAIN-SUFFIX,openai.com,ChatGPT
 DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com,Gemini
 DOMAIN,autopush-cloudcode-pa.sandbox.googleapis.com,Gemini
 DOMAIN,businessaicode.googleapis.com,Gemini
-DOMAIN-SUFFIX,google.com,Google
-DOMAIN-SUFFIX,google,Google
-DOMAIN-SUFFIX,goog,Google
-DOMAIN-SUFFIX,google.cn,Google
-DOMAIN-SUFFIX,google.com.hk,Google
-DOMAIN-SUFFIX,google.co.jp,Google
-DOMAIN-SUFFIX,google.co.uk,Google
-DOMAIN-SUFFIX,googleapis.cn,Google
-DOMAIN-SUFFIX,recaptcha.net,Google
+DOMAIN-SUFFIX,google.com,谷歌
+DOMAIN-SUFFIX,google,谷歌
+DOMAIN-SUFFIX,goog,谷歌
+DOMAIN-SUFFIX,google.cn,谷歌
+DOMAIN-SUFFIX,google.com.hk,谷歌
+DOMAIN-SUFFIX,google.co.jp,谷歌
+DOMAIN-SUFFIX,google.co.uk,谷歌
+DOMAIN-SUFFIX,googleapis.cn,谷歌
+DOMAIN-SUFFIX,recaptcha.net,谷歌
 GEOIP,CN,DIRECT
-FINAL,🔘 PROXY-Gate
+FINAL,🔘 代理总闸
 
 [Remote Rule]
 https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/OpenAI/OpenAI.list, policy=ChatGPT, tag=OpenAI, enabled=true
@@ -365,11 +365,11 @@ https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Tik
 https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Facebook/Facebook.list, policy=Meta, tag=Facebook, enabled=true
 https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Instagram/Instagram.list, policy=Meta, tag=Instagram, enabled=true
 https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Whatsapp/Whatsapp.list, policy=Meta, tag=Whatsapp, enabled=true
-https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Copilot/Copilot.list, policy=Microsoft, tag=Copilot, enabled=true
-https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Microsoft/Microsoft.list, policy=Microsoft, tag=Microsoft, enabled=true
+https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Copilot/Copilot.list, policy=微软, tag=Copilot, enabled=true
+https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Microsoft/Microsoft.list, policy=微软, tag=微软, enabled=true
 https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/iCloud/iCloud.list, policy=iCloud, tag=iCloud, enabled=true
-https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Apple/Apple.list, policy=Apple, tag=Apple, enabled=true
-https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Amazon/Amazon.list, policy=Amazon, tag=Amazon, enabled=true
+https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Apple/Apple.list, policy=苹果, tag=苹果, enabled=true
+https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Amazon/Amazon.list, policy=亚马逊, tag=亚马逊, enabled=true
 https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/ChinaMax/ChinaMax.list, policy=DIRECT, tag=ChinaMax, enabled=true
 
 [Host]
@@ -380,16 +380,16 @@ https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Chi
 
 [Plugin]
 # 插件来源：iKeLee (https://t.me/iKeLee) / https://hub.kelee.one
-# policy 映射到本配置的 🔘 PROXY-Gate（iKeLee 原配置用 兜底后备策略，本配置无此组）
+# policy 映射到本配置的 🔘 代理总闸（iKeLee 原配置用 兜底后备策略，本配置无此组）
 https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx, pin=true, enabled=true
 https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx, pin=true, enabled=true
 https://kelee.one/Tool/Loon/Lpx/QuickSearch.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx, policy=🔘 PROXY-Gate, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx, policy=🔘 代理总闸, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/TestFlightRegionUnlock.lpx, policy=DIRECT, enabled=false
-https://kelee.one/Tool/Loon/Lpx/BoxJs.lpx, policy=🔘 PROXY-Gate, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Sub-Store.lpx, policy=🔘 PROXY-Gate, enabled=true
-https://kelee.one/Tool/Loon/Lpx/Script-Hub.lpx, policy=🔘 PROXY-Gate, enabled=true
+https://kelee.one/Tool/Loon/Lpx/BoxJs.lpx, policy=🔘 代理总闸, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Sub-Store.lpx, policy=🔘 代理总闸, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Script-Hub.lpx, policy=🔘 代理总闸, enabled=true
 
 [Mitm]
 ca-p12 = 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
