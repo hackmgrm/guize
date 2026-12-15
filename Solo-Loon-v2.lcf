@@ -12,8 +12,8 @@ ip-mode = v4-only
 ipv6-vif = off
 dns-server = system
 sni-sniffing = true
-disable-stun = true
-udp-fallback-mode = REJECT
+disable-stun = false
+udp-fallback-mode = DIRECT
 disconnect-on-policy-change = false
 allow-wifi-access = false
 wifi-access-http-port = 7222
@@ -22,11 +22,10 @@ interface-mode = auto
 test-timeout = 5
 internet-test-url = http://connectivitycheck.platform.hicloud.com/generate_204
 proxy-test-url = http://www.gstatic.com/generate_204
-skip-proxy = 192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,localhost,*.local
-bypass-tun = 10.0.0.0/8,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.168.0.0/16
+skip-proxy = 192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,localhost,*.local,100.64.0.0/10
+bypass-tun = 10.0.0.0/8,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.168.0.0/16,100.64.0.0/10
 
 [Proxy]
-loon = tailscale,allow-inbound=true
 
 [Remote Proxy]
 # 在此填入你的订阅地址（不要提交到公开仓库）：
@@ -118,7 +117,8 @@ Github = select,🔘 代理总闸,🖥️ 全部节点,🌍 全球备用,🌍 �
 马来西亚自动 = url-test,马来西亚过滤,interval = 900,tolerance = 50,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
 
 [Rule]
-IP-CIDR,100.64.0.0/10,loon,no-resolve
+IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+IP-CIDR6,fd7a:115c:a1e0::/48,DIRECT,no-resolve
 IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
 IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
 IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
@@ -392,8 +392,8 @@ https://kelee.one/Tool/Loon/Lpx/Sub-Store.lpx, policy=🔘 代理总闸, enabled
 https://kelee.one/Tool/Loon/Lpx/Script-Hub.lpx, policy=🔘 代理总闸, enabled=true
 
 [Mitm]
-ca-p12 = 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
-ca-passphrase = 9309LQH3
+ca-p12 = <YOUR_MITM_CA_P12_BASE64>
+ca-passphrase = <YOUR_MITM_PASSPHRASE>
 hostname =
 ca-p12=
 ca-passphrase=
