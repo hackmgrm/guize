@@ -65,6 +65,11 @@ dns:
     - 0.0.0.0/32
   fake-ip-filter:
   - geosite:cn
+  - '*.tailscale.com'
+  - 'controlplane.tailscale.com'
+  - 'login.tailscale.com'
+  - 'api.tailscale.com'
+  - '*.ts.net'
   - '*.lan'
   - '*.local'
   - localhost
