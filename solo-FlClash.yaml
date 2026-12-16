@@ -8,13 +8,13 @@ log-level: info
 external-controller: 127.0.0.1:9090
 unified-delay: true
 tcp-concurrent: true
-ipv6: true
+ipv6: false
 tun:
   enable: true
   stack: mixed
   auto-route: true
   auto-detect-interface: true
-  strict-route: false
+  strict-route: true
   route-exclude-address:
   - 100.64.0.0/10
   - fd7a:115c:a1e0::/48
@@ -27,6 +27,7 @@ dns:
   prefer-h3: false
   enhanced-mode: fake-ip
   fake-ip-range: 198.18.0.1/16
+  fake-ip-range6: 2001:2::/48
   default-nameserver:
   - 223.5.5.5
   - 119.29.29.29
@@ -42,8 +43,6 @@ dns:
   - https://dns.alidns.com/dns-query
   - https://doh.pub/dns-query
   nameserver-policy:
-    '+.ts.net':
-    - 100.100.100.100
     dns.cloudflare.com:
     - 1.1.1.1
     - 1.0.0.1
@@ -72,7 +71,6 @@ dns:
   - '+.ts.net'
   - '+.tailscale.com'
   - '+.tailscale.io'
-  - '+.tailscale.net'
   - geosite:cn
   - '*.lan'
   - '*.local'
@@ -119,6 +117,13 @@ proxy-groups:
   interval: 600
   tolerance: 50
   exclude-filter: 套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|距离下次重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明
+- name: 🤖 AI-Auto
+  type: url-test
+  include-all: true
+  url: https://www.gstatic.com/generate_204
+  interval: 900
+  tolerance: 100
+  exclude-filter: (?i)香港|Hong[ _-]?Kong|🇭🇰|\bHK\b|澳门|澳門|Macau|🇲🇴|\bMO\b|中国|中國|China|🇨🇳|\bCN\b|俄罗斯|俄羅斯|Russia|🇷🇺|\bRU\b|套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|距离下次重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明
 - name: 🇭🇰 香港-Auto
   type: url-test
   include-all: true
@@ -271,15 +276,15 @@ proxy-groups:
 - name: TikTok
   type: select
   proxies:
-  - 🔘 PROXY-Gate
-  - 🇭🇰 香港-Auto
-  - 🇹🇼 台湾-Auto
+  - 🤖 AI-Auto
   - 🇯🇵 日本-Auto
-  - 🇸🇬 新加坡-Auto
   - 🇺🇸 美国-Auto
+  - 🇸🇬 新加坡-Auto
+  - 🇹🇼 台湾-Auto
   - 🇲🇾 马来西亚-Auto
   - 🇰🇷 韩国-Auto
   - 🇳🇱 荷兰-Auto
+  - 🔘 PROXY-Gate
   - 🌍 Global-Auto
   - 🖥️ All-Nodes
   - DIRECT
@@ -305,15 +310,15 @@ proxy-groups:
 - name: ChatGPT
   type: select
   proxies:
-  - 🔘 PROXY-Gate
-  - 🇭🇰 香港-Auto
-  - 🇹🇼 台湾-Auto
+  - 🤖 AI-Auto
+  - 🇺🇸 美国-Auto
   - 🇯🇵 日本-Auto
   - 🇸🇬 新加坡-Auto
-  - 🇺🇸 美国-Auto
+  - 🇹🇼 台湾-Auto
   - 🇲🇾 马来西亚-Auto
   - 🇰🇷 韩国-Auto
   - 🇳🇱 荷兰-Auto
+  - 🔘 PROXY-Gate
   - 🌍 Global-Auto
   - 🖥️ All-Nodes
   - DIRECT
@@ -322,15 +327,15 @@ proxy-groups:
 - name: Gemini
   type: select
   proxies:
-  - 🔘 PROXY-Gate
-  - 🇭🇰 香港-Auto
-  - 🇹🇼 台湾-Auto
+  - 🤖 AI-Auto
+  - 🇺🇸 美国-Auto
   - 🇯🇵 日本-Auto
   - 🇸🇬 新加坡-Auto
-  - 🇺🇸 美国-Auto
+  - 🇹🇼 台湾-Auto
   - 🇲🇾 马来西亚-Auto
   - 🇰🇷 韩国-Auto
   - 🇳🇱 荷兰-Auto
+  - 🔘 PROXY-Gate
   - 🌍 Global-Auto
   - 🖥️ All-Nodes
   - DIRECT
@@ -339,15 +344,15 @@ proxy-groups:
 - name: Claude
   type: select
   proxies:
-  - 🔘 PROXY-Gate
-  - 🇭🇰 香港-Auto
-  - 🇹🇼 台湾-Auto
+  - 🤖 AI-Auto
+  - 🇺🇸 美国-Auto
   - 🇯🇵 日本-Auto
   - 🇸🇬 新加坡-Auto
-  - 🇺🇸 美国-Auto
+  - 🇹🇼 台湾-Auto
   - 🇲🇾 马来西亚-Auto
   - 🇰🇷 韩国-Auto
   - 🇳🇱 荷兰-Auto
+  - 🔘 PROXY-Gate
   - 🌍 Global-Auto
   - 🖥️ All-Nodes
   - DIRECT
@@ -356,15 +361,15 @@ proxy-groups:
 - name: Grok
   type: select
   proxies:
-  - 🔘 PROXY-Gate
-  - 🇭🇰 香港-Auto
-  - 🇹🇼 台湾-Auto
+  - 🤖 AI-Auto
+  - 🇺🇸 美国-Auto
   - 🇯🇵 日本-Auto
   - 🇸🇬 新加坡-Auto
-  - 🇺🇸 美国-Auto
+  - 🇹🇼 台湾-Auto
   - 🇲🇾 马来西亚-Auto
   - 🇰🇷 韩国-Auto
   - 🇳🇱 荷兰-Auto
+  - 🔘 PROXY-Gate
   - 🌍 Global-Auto
   - 🖥️ All-Nodes
   - DIRECT
@@ -603,6 +608,7 @@ rules:
 - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - GEOIP,LAN,DIRECT,no-resolve
+- AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
 - DOMAIN-SUFFIX,push.apple.com,Apple Push
 - DOMAIN-SUFFIX,push-apple.com.akadns.net,Apple Push
 - DOMAIN-KEYWORD,apple.com.edgekey.net,Apple Push
@@ -619,10 +625,10 @@ rules:
 - DOMAIN-SUFFIX,ilce.alicdn.com,DIRECT
 - RULE-SET,Advertising,REJECT
 - RULE-SET,Advertising_Domain,REJECT
-- RULE-SET,Advertising_iP,REJECT
+- RULE-SET,Advertising_iP,REJECT,no-resolve
 - RULE-SET,ACL4SSR_BanAD,REJECT
 - RULE-SET,ACL4SSR_BanProgramAD,REJECT
-- RULE-SET,ACL4SSR_BanProgramAD_iP,REJECT
+- RULE-SET,ACL4SSR_BanProgramAD_iP,REJECT,no-resolve
 - DOMAIN-SUFFIX,aicoin.com,🔘 PROXY-Gate
 - DOMAIN-SUFFIX,coinbase.com,🔘 PROXY-Gate
 - DOMAIN-SUFFIX,binance.com,🔘 PROXY-Gate
@@ -645,7 +651,7 @@ rules:
 - DOMAIN-SUFFIX,ggpht.com,YouTube
 - RULE-SET,Netflix,Netflix
 - RULE-SET,Netflix_Domain,Netflix
-- RULE-SET,Netflix_IP,Netflix
+- RULE-SET,Netflix_IP,Netflix,no-resolve
 - DOMAIN-KEYWORD,apiproxy-device-prod-nlb-,Netflix
 - DOMAIN-KEYWORD,dualstack.apiproxy-,Netflix
 - DOMAIN-KEYWORD,dualstack.ichnaea-web-,Netflix
@@ -685,12 +691,11 @@ rules:
 - DOMAIN,workos.imgix.net,ChatGPT
 - DOMAIN,setup.workos.com,ChatGPT
 - DOMAIN,ct.sendgrid.net,ChatGPT
-- DOMAIN,oaistatsig.com,ChatGPT
 - DOMAIN,rum.browser-intake-datadoghq.com,ChatGPT
 - DOMAIN,challenges.cloudflare.com,ChatGPT
 - DOMAIN-KEYWORD,openai,ChatGPT
-- IP-CIDR,64.23.132.171/32,ChatGPT
-- IP-ASN,20473,ChatGPT
+- IP-CIDR,64.23.132.171/32,ChatGPT,no-resolve
+- IP-ASN,20473,ChatGPT,no-resolve
 - DOMAIN,ai.google.dev,Gemini
 - DOMAIN,alkalicore-pa.clients6.google.com,Gemini
 - DOMAIN,alkalimakersuite-pa.clients6.google.com,Gemini
@@ -794,7 +799,7 @@ rules:
 - DOMAIN-SUFFIX,licdn.com,LinkedIn
 - DOMAIN-SUFFIX,linkedin.cn,LinkedIn
 - RULE-SET,Copilot_Domain,Microsoft
-- RULE-SET,Copilot_IP,Microsoft
+- RULE-SET,Copilot_IP,Microsoft,no-resolve
 - RULE-SET,Microsoft,Microsoft
 - DOMAIN,mask.icloud.com,iCloud
 - DOMAIN,mask-h2.icloud.com,iCloud
