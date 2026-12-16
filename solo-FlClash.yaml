@@ -11,10 +11,13 @@ tcp-concurrent: true
 ipv6: true
 tun:
   enable: true
-  stack: gvisor
+  stack: mixed
   auto-route: true
   auto-detect-interface: true
-  strict-route: true
+  strict-route: false
+  route-exclude-address:
+  - 100.64.0.0/10
+  - fd7a:115c:a1e0::/48
   dns-hijack:
   - any:53
 dns:
@@ -39,6 +42,8 @@ dns:
   - https://dns.alidns.com/dns-query
   - https://doh.pub/dns-query
   nameserver-policy:
+    '+.ts.net':
+    - 100.100.100.100
     dns.cloudflare.com:
     - 1.1.1.1
     - 1.0.0.1
@@ -64,6 +69,10 @@ dns:
     - 127.0.0.0/8
     - 0.0.0.0/32
   fake-ip-filter:
+  - '+.ts.net'
+  - '+.tailscale.com'
+  - '+.tailscale.io'
+  - '+.tailscale.net'
   - geosite:cn
   - '*.lan'
   - '*.local'
@@ -581,6 +590,14 @@ proxy-groups:
   include-all-providers: true
   exclude-filter: 套餐|剩余流量|流量剩余|流量用量|已用流量|总流量|流量重置|距离下次重置|到期|过期|有效期|剩余时间|官网|续费|公告|通知|客服|工单|邀请链接|使用说明
 rules:
+- IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+- IP-CIDR6,fd7a:115c:a1e0::/48,DIRECT,no-resolve
+- DOMAIN-SUFFIX,ts.net,DIRECT
+- PROCESS-NAME,tailscaled.exe,DIRECT
+- PROCESS-NAME,tailscale-ipn.exe,DIRECT
+- PROCESS-NAME,tailscaled,DIRECT
+- PROCESS-NAME,Tailscale,DIRECT
+- PROCESS-NAME,io.tailscale.ipn.macsys.network-extension,DIRECT
 - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
