@@ -65,6 +65,8 @@ dns:
     - 0.0.0.0/32
   fake-ip-filter:
   - geosite:cn
+  - '*.lan'
+  - '*.local'
   - localhost
   - '*.msftconnecttest.com'
   - '*.msftncsi.com'
