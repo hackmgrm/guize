@@ -23,7 +23,9 @@ test-timeout = 5
 internet-test-url = http://connectivitycheck.platform.hicloud.com/generate_204
 proxy-test-url = http://www.gstatic.com/generate_204
 skip-proxy = 192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,localhost,*.local,100.64.0.0/10
-bypass-tun = 10.0.0.0/8,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.168.0.0/16,100.64.0.0/10
+# 勿将 100.64.0.0/10 加入 bypass-tun：Loon 会为此装一条指向物理网关的路由，
+# 抢走 Tailscale 的 utun 路由，导致其他设备经 tailnet 连不上本机（回包走 en0 丢失）。
+bypass-tun = 10.0.0.0/8,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.168.0.0/16
 
 [Proxy]
 
